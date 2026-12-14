@@ -7,7 +7,7 @@ Better streaming, better security, better ease of use; all on a tiny finger-size
 ## Disclaimers
 
 ### !! THIS PROJECT IS NOT VIBECODED, AND NO AI COMMITS WILL EVER TAKE PART IN IT !!
-That's right, I'm somewhat competent
+That's right, I'm somewhat competent, and I hate having to specify that considering pretty much everyone can just ask an AI to write code for them
 
 - This project is specifically built for the XIAO ESP32S3 Sense, other boards are untested! Proceed at your own risk.
 - This project uses Arduino IDE'S CameraWebServer as a base, with tweaked code and added sections to enhance the experience. All rights to the respective owners.
