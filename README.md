@@ -68,7 +68,7 @@ We're going to redirect certain external traffic to the camera so we can see the
 - Connect to WiFi and log into your router
 - Find a setting like "Port Forwarding", "Port Mapping", "Virtual Server" or similiar (you might have to enable some kind of "Expert User" mode in order to access this settings)
 - Once located, make the following changes (make a new rule if necessary):
-> **(Note that 192.168.1.6 is the new, static IP of the camera; Be sure to input that)**:
+> **(Note that 192.168.1.6 is the new static IP of the camera; Be sure to input that)**:
 > **(Also be sure to open ports numbered 443 specifically)**:
 <img width="695" height="231" alt="image" src="https://github.com/user-attachments/assets/fc537c7b-40e0-4bbb-af6c-3a2780869c2e" />
 - Save changes if necessary
